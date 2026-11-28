@@ -1,0 +1,4 @@
+"sector","ticker","modelo","ultimo_cierre","vol_diaria","vol_anual","VaR99_USD"
+"Energía","XOM","GARCH","2026-11-27",1.68,26.7,38359
+"Servicios Públicos","NEE","GJR","2026-11-27",1.35,21.4,30916
+"TI","AAPL","EWMA","2026-11-27",1.44,22.9,32936

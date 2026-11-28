@@ -1,0 +1,46 @@
+"ticker","modelo","sector","y","no_conv","dias_cero"
+"AES","GJR","Utilities",0.52448394352118,0,0
+"AES","EWMA","Utilities",0.660913614811938,0,0
+"AES","GARCH","Utilities",0.577979286820719,0,0
+"ANET","EWMA","Information Technology",0.750249442348912,0,0
+"ANET","GARCH","Information Technology",0.74519212390593,0,0
+"ANET","GJR","Information Technology",0.738670345756921,0,0
+"AVGO","EWMA","Information Technology",0.89153227902835,0,0
+"AVGO","GARCH","Information Technology",0.963215127010699,0,0
+"AVGO","GJR","Information Technology",0.981598882066876,0,0
+"DVN","GARCH","Energy",0.405546223852112,0,0
+"DVN","GJR","Energy",0.415055629396222,0,0
+"DVN","EWMA","Energy",0.387711538237155,0,0
+"EXC","EWMA","Utilities",0.332173834972133,0,0
+"EXC","GARCH","Utilities",0.281793421880071,0,0
+"EXC","GJR","Utilities",0.283282930936506,0,0
+"FE","GJR","Utilities",0.380040805736552,0,0
+"FE","GARCH","Utilities",0.34022773237368,0,0
+"FE","EWMA","Utilities",0.38143015760059,0,0
+"FSLR","GJR","Information Technology",0.591710081094418,0,0
+"FSLR","EWMA","Information Technology",0.591520167952595,0,0
+"FSLR","GARCH","Information Technology",0.636172121150375,0,0
+"HAL","EWMA","Energy",0.389336087435587,0,0
+"HAL","GARCH","Energy",0.393522447804677,0,0
+"HAL","GJR","Energy",0.377821236713251,0,0
+"NTAP","GJR","Information Technology",0.798300940711482,0,0
+"NTAP","EWMA","Information Technology",0.828567430406072,0,0
+"NTAP","GARCH","Information Technology",0.889632084315151,0,0
+"OXY","EWMA","Energy",0.453548248005981,0,0
+"OXY","GARCH","Energy",0.454639339081939,0,0
+"OXY","GJR","Energy",0.462745399430067,0,0
+"PSX","GARCH","Energy",0.354628896949988,0,0
+"PSX","GJR","Energy",0.345733145133708,0,0
+"PSX","EWMA","Energy",0.374691731108577,0,0
+"SRE","GJR","Utilities",1.76607442366036,0,0
+"SRE","GARCH","Utilities",1.64555648628296,0,0
+"SRE","EWMA","Utilities",1.27862865303675,0,0
+"TEL","EWMA","Information Technology",0.564636518804976,0,0
+"TEL","GARCH","Information Technology",0.486830652389476,0,0
+"TEL","GJR","Information Technology",0.449882522897401,0,0
+"XEL","GARCH","Utilities",0.304422324327463,0,0
+"XEL","GJR","Utilities",0.305640681310158,0,0
+"XEL","EWMA","Utilities",0.414661837589272,0,0
+"XOM","EWMA","Energy",0.337923339071817,0,0
+"XOM","GARCH","Energy",0.352616823373023,0,0
+"XOM","GJR","Energy",0.356720802787633,0,0

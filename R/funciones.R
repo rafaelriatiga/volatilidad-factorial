@@ -21,3 +21,22 @@ qlike <- function(aprox, pron) {
   x <- aprox / pron
   x - log(x) - 1
 }
+
+# ------------------------------------------------------------
+# Pronóstico EWMA (RiskMetrics) de la varianza a un día
+# Entrada: r      = retornos logarítmicos diarios (sin NA)
+#          lambda = factor de decaimiento (0.94)
+#          n_ini  = días usados para el valor inicial
+# Salida:  h[t] = varianza pronosticada para el día t,
+#          usando SOLO información hasta el día t-1
+# ------------------------------------------------------------
+ewma_pronostico <- function(r, lambda = 0.94, n_ini = 20) {
+  n <- length(r)
+  h <- rep(NA_real_, n)
+  h[n_ini + 1] <- mean(r[1:n_ini]^2)                 # valor inicial
+  for (t in (n_ini + 2):n) {
+    h[t] <- lambda * h[t - 1] + (1 - lambda) * r[t - 1]^2
+  }
+  h
+}
+

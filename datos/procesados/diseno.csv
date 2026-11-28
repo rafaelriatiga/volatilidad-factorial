@@ -1,0 +1,64 @@
+"ticker","sector","modelo","orden_corrida"
+"FSLR","Information Technology","GJR",1
+"EXE","Energy","GARCH",2
+"PEG","Utilities","GJR",3
+"SMCI","Information Technology","EWMA",4
+"TRGP","Energy","GARCH",5
+"AVGO","Information Technology","EWMA",6
+"XOM","Energy","GJR",7
+"WMB","Energy","GARCH",8
+"NEE","Utilities","GJR",9
+"PPL","Utilities","GJR",10
+"ED","Utilities","EWMA",11
+"AES","Utilities","EWMA",12
+"CRWD","Information Technology","GJR",13
+"PSX","Energy","GARCH",14
+"HPQ","Information Technology","GJR",15
+"ES","Utilities","EWMA",16
+"FANG","Energy","GJR",17
+"AAPL","Information Technology","GARCH",18
+"NXPI","Information Technology","GARCH",19
+"SLB","Energy","EWMA",20
+"CSCO","Information Technology","GARCH",21
+"DDOG","Information Technology","GJR",22
+"D","Utilities","EWMA",23
+"OXY","Energy","EWMA",24
+"PCG","Utilities","EWMA",25
+"EVRG","Utilities","GARCH",26
+"APA","Energy","GJR",27
+"OKE","Energy","GJR",28
+"DTE","Utilities","GARCH",29
+"COP","Energy","EWMA",30
+"EOG","Energy","GJR",31
+"SO","Utilities","GJR",32
+"TYL","Information Technology","EWMA",33
+"VLO","Energy","GARCH",34
+"KLAC","Information Technology","EWMA",35
+"PNW","Utilities","EWMA",36
+"HAL","Energy","GARCH",37
+"FE","Utilities","GJR",38
+"MPC","Energy","GJR",39
+"DUK","Utilities","EWMA",40
+"NI","Utilities","GARCH",41
+"CDNS","Information Technology","GJR",42
+"CDW","Information Technology","EWMA",43
+"ORCL","Information Technology","EWMA",44
+"DVN","Energy","EWMA",45
+"KMI","Energy","GARCH",46
+"EQT","Energy","EWMA",47
+"TER","Information Technology","GARCH",48
+"QCOM","Information Technology","GJR",49
+"CVX","Energy","EWMA",50
+"CMS","Utilities","GARCH",51
+"AWK","Utilities","GARCH",52
+"AEP","Utilities","GJR",53
+"TPL","Energy","GJR",54
+"PTC","Information Technology","GJR",55
+"IBM","Information Technology","GARCH",56
+"XEL","Utilities","GARCH",57
+"TXN","Information Technology","EWMA",58
+"ATO","Utilities","GJR",59
+"ADSK","Information Technology","GARCH",60
+"EIX","Utilities","GARCH",61
+"APH","Information Technology","GARCH",62
+"BKR","Energy","EWMA",63

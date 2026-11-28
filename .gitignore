@@ -1,0 +1,9 @@
+# Archivos temporales de R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini

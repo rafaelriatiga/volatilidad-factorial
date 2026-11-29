@@ -61,6 +61,13 @@ plot(e_ord, type = "b", main = "Residuales vs. orden de corrida",
      xlab = "Orden de corrida", ylab = "Residuales"); abline(h = 0, lty = 2)
 dev.off()
 
+# Supuestos en la escala original (para justificar la transformación)
+aj_orig <- aov(y ~ modelo * sector, data = d)
+print(shapiro.test(residuals(aj_orig)))
+print(leveneTest(y ~ modelo * sector, data = d))
+set.seed(1)
+print(durbinWatsonTest(lm(y ~ modelo * sector, data = d_ord)))
+
 # --- 5. Regla de decisión fijada a priori --------------------
 p_int <- tabla["modelo:sector", "Pr(>F)"]
 if (p_int < 0.05) {
